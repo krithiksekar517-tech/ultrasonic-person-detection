@@ -1,4 +1,4 @@
-Ultrasonic Person Detection System
+Ultrasonic Person Detection System :
 
 About the Project
 
@@ -8,7 +8,7 @@ The main purpose of this project is to detect if someone comes close to the sens
 
 When the person moves away, the buzzer stops and the display shows "No person nearby".
 
-Components Used
+Components Used :
 
 Arduino Uno
 
@@ -20,9 +20,9 @@ Buzzer
 
 Breadboard
 
-Jumper wires
+Jumper wires.
 
-Connections
+Connections :
 
 I connected the components to Arduino as follows:
 
@@ -34,7 +34,7 @@ GND - GND
 
 TRIG - Digital pin 10
 
-ECHO - Digital pin 11
+ECHO - Digital pin 11.
 
 OLED Display:
 
@@ -44,15 +44,15 @@ GND - GND
 
 SDA - A4
 
-SCL - A5
+SCL - A5.
 
 Buzzer:
 
 Positive - Digital pin 9
 
-Negative - GND
+Negative - GND.
 
-Working
+Working :
 
 The HC-SR04 sensor continuously measures the distance of objects in front of it.
 
@@ -62,7 +62,7 @@ If the distance is below 10 cm, the OLED displays a detection message and the bu
 
 If the distance is 10 cm or more, the display shows that no person is nearby and the buzzer stays OFF.
 
-Software Used
+Software Used :
 
 Arduino IDE
 
@@ -70,23 +70,23 @@ Adafruit SSD1306 Library
 
 Adafruit GFX Library
 
-Wire Library
+Wire Library.
 
-Files
+Files :
 
 sketch.ino - Arduino program
 
 wiring-diagram.png.png - Circuit diagram
 
-hardware-setup.jpeg - My hardware setup
+hardware-setup.jpeg - My hardware setup.
 
-Demo Video
+Demo Video :
 
 Here is the video showing my hardware and how the project works:
 
-Watch Project Demo (https://drive.google.com/file/d/1jmQJeBykNw0pVZt4FdEhugOP48QedyAR/view?usp=sharing)
+Watch Project Demo (https://drive.google.com/file/d/1jmQJeBykNw0pVZt4FdEhugOP48QedyAR/view?usp=sharing).
 
-What I Learned
+What I Learned :
 
 While doing this project, I got to work with an ultrasonic sensor, OLED display and buzzer. I also learned how Arduino reads sensor values and controls outputs based on conditions.
 
