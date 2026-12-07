@@ -1,41 +1,51 @@
 # Ultrasonic Person Detection System
 
-## About
+## About the Project
 
-This is a small project I made using Arduino Uno, an ultrasonic sensor, an OLED display and a buzzer.
+I made this project using Arduino Uno and an HC-SR04 ultrasonic sensor.
 
-The idea is simple. When someone or something comes close to the sensor (less than 10 cm), the OLED displays **"Person detected near!!"** and the buzzer starts ringing. When the object moves away, the buzzer stops.
+The main purpose of this project is to detect if someone comes close to the sensor. If the distance becomes less than 10 cm, the OLED display shows "Person detected near!!" and the buzzer starts ringing.
 
-## Components I Used
+When the person moves away, the buzzer stops and the display shows "No person nearby".
+
+## Components Used
 
 - Arduino Uno
 - HC-SR04 Ultrasonic Sensor
-- OLED Display (SSD1306)
+- OLED Display
 - Buzzer
 - Breadboard
 - Jumper wires
 
 ## Connections
 
-| Component | Arduino Pin |
-|---|---|
-| HC-SR04 VCC | 5V |
-| HC-SR04 GND | GND |
-| HC-SR04 TRIG | D10 |
-| HC-SR04 ECHO | D11 |
-| Buzzer (+) | D9 |
-| Buzzer (-) | GND |
-| OLED VCC | 5V |
-| OLED GND | GND |
-| OLED SDA | A4 |
-| OLED SCL | A5 |
+I connected the components to Arduino as follows:
 
-## How I Made It Work
+**Ultrasonic Sensor:**
+- VCC - 5V
+- GND - GND
+- TRIG - Digital pin 10
+- ECHO - Digital pin 11
 
-First, the ultrasonic sensor measures the distance of the object in front of it. Arduino reads the sensor every 200 milliseconds and checks the distance.
+**OLED Display:**
+- VCC - 5V
+- GND - GND
+- SDA - A4
+- SCL - A5
 
-- If the distance is below 10 cm, the OLED shows **"Person detected near!!"** and the buzzer turns ON.
-- If the distance is 10 cm or more, the OLED shows **"No person nearby"** and the buzzer turns OFF.
+**Buzzer:**
+- Positive - Digital pin 9
+- Negative - GND
+
+## Working
+
+The HC-SR04 sensor continuously measures the distance of objects in front of it.
+
+Arduino reads the sensor every 200 milliseconds and checks the distance.
+
+If the distance is below 10 cm, the OLED displays a detection message and the buzzer turns ON.
+
+If the distance is 10 cm or more, the display shows that no person is nearby and the buzzer stays OFF.
 
 ## Software Used
 
@@ -44,23 +54,25 @@ First, the ultrasonic sensor measures the distance of the object in front of it.
 - Adafruit GFX Library
 - Wire Library
 
-## Project Files
+## Files
 
-- `sketch.ino` - My Arduino code
-- `wiring-diagram.png.png` - Circuit diagram
-- `hardware-setup.jpeg` - Photo of my hardware setup
+- sketch.ino - Arduino program
+- wiring-diagram.png.png - Circuit diagram
+- hardware-setup.jpeg - My hardware setup
 
-## Project Demo
+## Demo Video
 
-Here is a short video of my project working:
+Here is the video showing my hardware and how the project works:
 
-[Watch the project video](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+[Watch Project Demo](https://drive.google.com/file/d/1jmQJeBykNw0pVZt4FdEhugOP48QedyAR/view?usp=sharing)
 
 ## What I Learned
 
-While doing this project, I learned how to connect and work with an ultrasonic sensor, measure distance using Arduino, display the readings on an OLED and control a buzzer based on the sensor value.
+While doing this project, I got to work with an ultrasonic sensor, OLED display and buzzer. I also learned how Arduino reads sensor values and controls outputs based on conditions.
 
-It was a good hands-on experience and helped me understand the basics of sensors and actuators in embedded systems.
+It was a good starting project for understanding how sensors and actuators work together.
+
+**Created by:** Krithik
 
 ## Made by
 
